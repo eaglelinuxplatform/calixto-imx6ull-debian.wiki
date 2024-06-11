@@ -4,9 +4,9 @@
 
 This Wiki Page will guide you to 
 
-* create an image based on Debian Filesystem
-* boot the image from different interfaces SD card, eMMC or QSPI Flash
-* build applications for Calixto SOM
+* Create an image based on Debian Filesystem
+* Boot the image from different interfaces SD card, eMMC or QSPI Flash
+* Build applications for Calixto SOM
 
 Following products are supported by Calixto on Debian
 
