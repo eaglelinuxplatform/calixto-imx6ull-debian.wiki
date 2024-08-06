@@ -11,7 +11,7 @@ This Wiki Page will guide you to
 Following products are supported by Calixto on Debian
 
 * [IMX6ULL-VERSA-SOM](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/am335x‐versa‐nxt)
-* [IMX6ULL-TINY-SOM](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/am335x‐stamp‐nxt)
+* [IMX6ULL-TINY-SOM](https://github.com/eaglelinuxplatform/calixto-imx6ull-debian/wiki/imx6ull%E2%80%90tiny%E2%80%90som)
 
 Go to the website and check all of the product's features
 
